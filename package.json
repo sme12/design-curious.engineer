@@ -26,7 +26,7 @@
     "@tanstack/react-router-ssr-query": "^1.167.3",
     "@tanstack/react-start": "^1.170.0",
     "@tanstack/router-plugin": "^1.170.0",
-    "motion": "^12.42.2",
+    "motion": "^14.14.0",
     "posthog-js": "^1.417.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
