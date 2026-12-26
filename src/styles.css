@@ -1,11 +1,22 @@
 @import 'tailwindcss';
 
 /* Self-hosted fonts (see public/fonts, licenses alongside) */
+/* Allo 1.2.5 is a custom cut: weights 400-600, optical size, roundness fixed
+   at 50, Latin + Cyrillic. To change any of that, rebuild it at
+   https://allo.joshpuckett.me/configure/1npHJ9p9bjmNVRu8pCHoU7HD */
 @font-face {
-    font-family: 'Geist';
-    src: url('/fonts/geist-variable.woff2') format('woff2');
-    font-weight: 100 900;
+    font-family: 'Allo';
+    src: url('/fonts/allo-variable.woff2') format('woff2');
+    font-weight: 400 600;
     font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Allo';
+    src: url('/fonts/allo-regular-oblique.woff2') format('woff2');
+    font-weight: 400;
+    font-style: italic;
     font-display: swap;
 }
 
@@ -70,7 +81,7 @@
     --breakpoint-xs: 30rem; /* 480px — email CTA switches from compact to icon'd while still stretching */
 
     /* ---------- Fonts ---------- */
-    --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Allo', ui-sans-serif, system-ui, sans-serif;
     --font-hand: 'Shantell Sans', 'Segoe Print', cursive;
     --font-pixel: 'Geist Pixel', ui-monospace, monospace; /* scramble glyphs */
 
