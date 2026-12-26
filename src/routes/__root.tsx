@@ -9,7 +9,7 @@ const posthogHost = import.meta.env.VITE_PUBLIC_POSTHOG_HOST;
 const SITE_URL = "https://design-curious.engineer";
 const TITLE = "Vitalii's Website";
 const DESCRIPTION = "Vitalii Sazanov — a design-curious engineer";
-const SOCIAL_IMAGE = `${SITE_URL}/og-image-v2.png`;
+const SOCIAL_IMAGE = `${SITE_URL}/og-image-v3.png`;
 
 export const Route = createRootRoute({
 	head: () => ({
@@ -83,13 +83,13 @@ export const Route = createRootRoute({
 				href: appCss,
 			},
 			// Fonts are needed above the fold and gate the polaroid animation
-			// via document.fonts.ready; the desktop-only caption italic is left
-			// to load on demand
+			// via document.fonts.ready; the italics (desktop-only caption, names
+			// on /about) are left to load on demand
 			{
 				rel: "preload",
 				as: "font",
 				type: "font/woff2",
-				href: "/fonts/geist-variable.woff2",
+				href: "/fonts/allo-variable.woff2",
 				crossOrigin: "anonymous",
 			},
 			{
