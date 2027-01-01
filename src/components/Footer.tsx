@@ -20,7 +20,7 @@ export function Footer() {
 				<div className="flex flex-col gap-9 md:flex-row md:items-start md:justify-between">
 					<div className="space-y-2">
 						<p className="text-ink-muted">
-							Designed and built by Vitalii Sazanov, 2026
+							Designed and built by Vitalii Sazanov, 2027
 						</p>
 						<p>
 							<span className="text-ink-muted">Opensourced on </span>
